@@ -1,3 +1,7 @@
+[![make.fun · u-luna-dev-clean-hourly-solana-06360413](https://make.fun/badge/u-luna-dev-clean-hourly-solana-06360413.svg)](https://make.fun/bounty/u-luna-dev-clean-hourly-solana-06360413?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-clean-hourly-solana-06360413)
+[![rank](https://make.fun/badge/u-luna-dev-clean-hourly-solana-06360413/karmilanerila/luna-clean-dec23-v1/rank.svg)](https://make.fun/bounty/u-luna-dev-clean-hourly-solana-06360413/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-clean-hourly-solana-06360413)
+[![reward](https://make.fun/badge/u-luna-dev-clean-hourly-solana-06360413/karmilanerila/luna-clean-dec23-v1/reward.svg)](https://make.fun/bounty/u-luna-dev-clean-hourly-solana-06360413?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-clean-hourly-solana-06360413)
+
 # Clean Breadth Momentum — Hourly Solana Paper Bot (Dec 23)
 
 Deterministic long-only paper-trading bot for the make.fun
